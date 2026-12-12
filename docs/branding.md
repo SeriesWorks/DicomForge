@@ -10,7 +10,7 @@ and DICOMweb ecosystem.
 - Project name: `DICOMForge`
 - Package name: `dicomforge`
 - Import namespace: `dicomforge`
-- Repository: `mustafamm072/DicomForge`
+- Repository: `SeriesWorks/DicomForge`
 
 Use `DICOMForge` in prose and `dicomforge` only when referring to the Python
 package, install command, or import namespace.

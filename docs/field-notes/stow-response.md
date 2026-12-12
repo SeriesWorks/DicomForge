@@ -6,7 +6,7 @@ The example runs entirely in memory. It uses the DICOM JSON tags for the referen
 
 ## Run the example
 
-With DICOMForge installed, run the following Python code. The output below was checked against [source revision 5616d91](https://github.com/mustafamm072/DicomForge/blob/5616d9101e8ba2958a1786bdb20935e45513eda6/src/dicomforge/dicomweb.py).
+With DICOMForge installed, run the following Python code. The output below was checked against [source revision 5616d91](https://github.com/SeriesWorks/DicomForge/blob/5616d9101e8ba2958a1786bdb20935e45513eda6/src/dicomforge/dicomweb.py).
 
 ```python
 import json

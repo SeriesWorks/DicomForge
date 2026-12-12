@@ -4,7 +4,7 @@ build-backend = "hatchling.build"
 
 [project]
 name = "dicomforge"
-version = "0.12.0"
+version = "0.12.1"
 description = "A lightweight, typed Python DICOM processing toolkit for medical imaging."
 readme = "README.md"
 requires-python = ">=3.9"
@@ -48,10 +48,10 @@ all = ["pydicom>=2.4", "numpy>=1.23", "pillow>=10", "pynetdicom>=2.0", "requests
 dicomforge = "dicomforge.cli:main"
 
 [project.urls]
-Homepage = "https://github.com/mustafamm072/DicomForge"
-Repository = "https://github.com/mustafamm072/DicomForge"
-Documentation = "https://github.com/mustafamm072/DicomForge/tree/main/docs"
-Issues = "https://github.com/mustafamm072/DicomForge/issues"
+Homepage = "https://github.com/SeriesWorks/DicomForge"
+Repository = "https://github.com/SeriesWorks/DicomForge"
+Documentation = "https://github.com/SeriesWorks/DicomForge/tree/main/docs"
+Issues = "https://github.com/SeriesWorks/DicomForge/issues"
 
 [tool.hatch.build.targets.wheel]
 packages = ["src/dicomforge"]

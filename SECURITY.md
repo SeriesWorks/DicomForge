@@ -35,7 +35,7 @@ Do not include protected health information in vulnerability reports.
 ## Private contact and response scope
 
 Use the repository's private vulnerability-reporting facility when enabled:
-[report privately](https://github.com/mustafamm072/DicomForge/security/advisories/new).
+[report privately](https://github.com/SeriesWorks/DicomForge/security/advisories/new).
 If that facility is unavailable, request a private reporting channel from the
 maintainer via their GitHub profile without posting exploit details or data.
 There is currently no guaranteed commercial response-time SLA.
