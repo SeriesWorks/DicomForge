@@ -10,6 +10,7 @@ import unittest
 from pathlib import Path
 from unittest.mock import patch
 
+from dicomforge import __version__
 from dicomforge.collection import ReleasePolicy, inspect_collection, release_collection, validate_collection
 from dicomforge.dataset import as_dataset
 from dicomforge.errors import DicomValidationError
@@ -154,7 +155,7 @@ class CollectionTests(unittest.TestCase):
 
     def test_cli_help_version_inventory_validate_and_error_codes(self):
         self.assertEqual(self.cli('--help').returncode, 0)
-        self.assertIn('0.12.0', self.cli('--version').stdout)
+        self.assertIn(__version__, self.cli('--version').stdout)
         for command in ('inventory', 'validate'):
             result = self.cli(command, *self.paths)
             self.assertEqual(result.returncode, 0, result.stderr)

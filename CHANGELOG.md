@@ -2,6 +2,11 @@
 
 ## Unreleased
 
+## 0.12.1 - 2026-12-12
+
+- Move the project to [SeriesWorks](https://github.com/SeriesWorks/DicomForge)
+  and fix the documentation links on PyPI. The package name stays `dicomforge`.
+
 - Preserve metadata deletions, additions, edits, and unchanged numeric lexical
   forms when `DicomFile.load_pixels()` completes a metadata-only read.
 - Resolve signed implicit-VR attributes after the full local/ancestor pixel

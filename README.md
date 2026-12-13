@@ -1,7 +1,7 @@
 # DICOMForge
 
 [![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.20192747.svg)](https://doi.org/10.5281/zenodo.20192747)
-[![CI](https://github.com/mustafamm072/DicomForge/actions/workflows/ci.yml/badge.svg)](https://github.com/mustafamm072/DicomForge/actions/workflows/ci.yml)
+[![CI](https://github.com/SeriesWorks/DicomForge/actions/workflows/ci.yml/badge.svg)](https://github.com/SeriesWorks/DicomForge/actions/workflows/ci.yml)
 ![Python](https://img.shields.io/badge/python-3.9%20%E2%80%93%203.14-blue)
 ![License](https://img.shields.io/badge/license-MIT-green)
 ![Core](https://img.shields.io/badge/core-dependency--free-brightgreen)
@@ -11,8 +11,8 @@ research data releases.** DICOMForge has no mandatory third-party dependencies.
 Use the Python API or the same workflows from a small JSON command-line tool.
 
 Version 0.12 fixes the end-to-end correctness problems identified in the
-[critical review](docs/critical-review-2026-10-25.md). See the
-[migration guide](docs/migration-0.12.md) before upgrading: backend selection,
+[critical review](https://github.com/SeriesWorks/DicomForge/blob/main/docs/critical-review-2026-10-25.md). See the
+[migration guide](https://github.com/SeriesWorks/DicomForge/blob/main/docs/migration-0.12.md) before upgrading: backend selection,
 UID mappings, reports, and some validation outcomes deliberately change.
 
 ## Install
@@ -129,7 +129,7 @@ source tokens, output hashes, and pseudonyms are controlled, potentially linkabl
 data. Store manifests accordingly. The starter profile and release policy do
 not implement every PS3.15 option or inspect pixels, recognizable anatomy,
 overlays, documents, or structured report content. Unsupported content requires
-review. See [safety](docs/safety.md) and [conformance](docs/conformance.md).
+review. See [safety](https://github.com/SeriesWorks/DicomForge/blob/main/docs/safety.md) and [conformance](https://github.com/SeriesWorks/DicomForge/blob/main/docs/conformance.md).
 
 ## CLI
 
@@ -205,11 +205,11 @@ python -m mypy src/dicomforge
 python -m build
 ```
 
-[Compatibility](docs/compatibility.md), [architecture](docs/architecture.md),
-[contributing](CONTRIBUTING.md), [release notes](CHANGELOG.md), and
-[security](SECURITY.md) define the supported contract and remaining limits.
+[Compatibility](https://github.com/SeriesWorks/DicomForge/blob/main/docs/compatibility.md), [architecture](https://github.com/SeriesWorks/DicomForge/blob/main/docs/architecture.md),
+[contributing](https://github.com/SeriesWorks/DicomForge/blob/main/CONTRIBUTING.md), [release notes](https://github.com/SeriesWorks/DicomForge/blob/main/CHANGELOG.md), and
+[security](https://github.com/SeriesWorks/DicomForge/blob/main/SECURITY.md) define the supported contract and remaining limits.
 `tools/check_matrix.py` tests actual wheels under supplied Python interpreters;
 `tools/check_package.py` verifies packaging and the lightweight import contract.
 The bundled standard dictionary is versioned and has documented
-[provenance/licensing](src/dicomforge/data/README.md). Cite the project using
-[CITATION.cff](CITATION.cff).
+[provenance/licensing](https://github.com/SeriesWorks/DicomForge/blob/main/src/dicomforge/data/README.md). Cite the project using
+[CITATION.cff](https://github.com/SeriesWorks/DicomForge/blob/main/CITATION.cff).

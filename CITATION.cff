@@ -1,12 +1,13 @@
 cff-version: 1.2.0
-message: "If you use DicomForge in your research, please cite it as below."
+message: "If you use DicomForge in your research, please cite the software using its DOI."
 type: software
 title: "DicomForge: A Lightweight Python Toolkit for Typed DICOM Processing and Medical Imaging Workflows"
-version: 0.12.0
-date-released: 2026-11-01
+version: 0.12.1
+date-released: 2026-12-12
+doi: 10.5281/zenodo.20192747
 license: MIT
-repository-code: "https://github.com/mustafamm072/DicomForge"
-url: "https://github.com/mustafamm072/DicomForge"
+repository-code: "https://github.com/SeriesWorks/DicomForge"
+url: "https://github.com/SeriesWorks/DicomForge"
 abstract: >-
   DicomForge is a typed, dependency-free Python library for DICOM processing.
   It provides tag normalization, transfer syntax classification, pixel metadata
@@ -27,13 +28,3 @@ authors:
   - family-names: Merchant
     given-names: Mustufa
     affiliation: "Kub Technologies Inc."
-preferred-citation:
-  type: article
-  title: "DicomForge: A Lightweight Python Toolkit for Typed DICOM Processing and Medical Imaging Workflows"
-  authors:
-    - family-names: Merchant
-      given-names: Mustufa
-      affiliation: "Kub Technologies Inc."
-  journal: "Journal of Open Source Software"
-  year: 2026
-  url: "https://github.com/mustafamm072/DicomForge"
